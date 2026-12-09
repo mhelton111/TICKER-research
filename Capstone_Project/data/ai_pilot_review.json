@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-09",
+  "recommended_cap": 0.025,
+  "risk_flags": ["pricing_and_reimbursement", "obesity_competition", "product_concentration", "valuation_expectations"],
+  "my_disposition": "corrected",
+  "manual_protocol": "The bounded research record uses public information available through 2026-12-09. The 2.5% research ceiling remains unchanged because the refreshed record does not independently resolve valuation expectations or XLV look-through exposure.",
+  "citations": [
+    {"filing_date": "2026-10-29", "accession": "0000059478-26-000108", "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"},
+    {"filing_date": "2026-10-29", "accession": "0000059478-26-000104", "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm"},
+    {"filing_date": "2026-12-07", "accession": "0000059478-26-000127", "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm"}
+  ]
+}

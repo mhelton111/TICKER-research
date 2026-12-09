@@ -1,0 +1,389 @@
+WEBVTT
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/4-0
+00:00:05.234 --> 00:00:08.663
+<v Matthew C Helton>Before I begin,
+this is an educational analysis system</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/4-1
+00:00:08.663 --> 00:00:13.029
+<v Matthew C Helton>only and not investment advice.
+I am presenting my own capstone work,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/4-2
+00:00:13.029 --> 00:00:16.895
+<v Matthew C Helton>including the decisions I made,
+the assumptions I challenged,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/4-3
+00:00:16.895 --> 00:00:21.073
+<v Matthew C Helton>and the limitations I found.
+My capstone asks a specific committee</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/4-4
+00:00:21.073 --> 00:00:24.066
+<v Matthew C Helton>question. Should Meridian authorize a 0%,
+2.5%,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/4-5
+00:00:24.066 --> 00:00:27.434
+<v Matthew C Helton>or 5% direct Lilly sleeve inside a
+reserve portfolio?</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/6-0
+00:00:27.914 --> 00:00:30.954
+<v Matthew C Helton>and should the committee approve, revise,
+defer,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/6-1
+00:00:30.954 --> 00:00:34.056
+<v Matthew C Helton>or reject the integrated system for
+decision use.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/6-2
+00:00:34.056 --> 00:00:38.710
+<v Matthew C Helton>My current recommendation is to defer a
+direct Lilly sleeve and approve an</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/6-3
+00:00:38.710 --> 00:00:42.495
+<v Matthew C Helton>ETF-only paper pilot.
+I'm not saying Lilly is a bad company.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/6-4
+00:00:42.495 --> 00:00:46.714
+<v Matthew C Helton>I'm saying that an interesting company
+with a strong GLP innovation</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/7-0
+00:00:46.954 --> 00:00:50.714
+<v Matthew C Helton>does not automatically deserve a direct
+weight in the reserve portfolio.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/8-0
+00:00:54.474 --> 00:00:57.291
+<v Matthew C Helton>My original personal view was more
+optimistic.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/8-1
+00:00:57.291 --> 00:01:01.606
+<v Matthew C Helton>I selected Lilly because of its GLP
+innovation, its operating momentum,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/8-2
+00:01:01.606 --> 00:01:06.162
+<v Matthew C Helton>and the possibility of future growth from
+products and pipeline candidates,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/8-3
+00:01:06.162 --> 00:01:10.717
+<v Matthew C Helton>such as investigational retatrutide.
+I also thought a small direct position</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/8-4
+00:01:10.717 --> 00:01:14.074
+<v Matthew C Helton>could potentially improve returns while
+the ETF sleeves</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/9-0
+00:01:14.194 --> 00:01:17.817
+<v Matthew C Helton>and reserve protected the portfolio.
+At the same time,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/9-1
+00:01:17.817 --> 00:01:22.560
+<v Matthew C Helton>I recognize the risks: product
+concentration, obesity drug competition,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/9-2
+00:01:22.560 --> 00:01:26.512
+<v Matthew C Helton>lower cost alternatives,
+pricing or reimbursement pressure,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/9-3
+00:01:26.512 --> 00:01:30.794
+<v Matthew C Helton>valuation expectations,
+and indirect Lilly exposure through XLV.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/10-0
+00:01:34.394 --> 00:01:39.530
+<v Matthew C Helton>The most important evolution in my
+thinking came from the locked and changed</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/10-1
+00:01:39.530 --> 00:01:43.933
+<v Matthew C Helton>input test. Before I ran it,
+I made a prediction and committed it</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/10-2
+00:01:43.933 --> 00:01:48.269
+<v Matthew C Helton>before seeing the result.
+I increased only the minimum estimated</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/10-3
+00:01:48.269 --> 00:01:51.271
+<v Matthew C Helton>annual return objective from 6.5% to 7.
+75%.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/10-4
+00:01:51.271 --> 00:01:55.674
+<v Matthew C Helton>I predicted that the system would select
+a 5% direct Lilly sleeve</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/11-0
+00:01:55.994 --> 00:02:00.384
+<v Matthew C Helton>because stronger return demand would
+favor Lilly's recent performance,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/11-1
+00:02:00.384 --> 00:02:04.528
+<v Matthew C Helton>GLP outlook, and financial performance.
+That prediction was wrong.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/11-2
+00:02:04.528 --> 00:02:07.496
+<v Matthew C Helton>The actual direct Lilly allocation
+remained 0%.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/11-3
+00:02:07.496 --> 00:02:11.269
+<v Matthew C Helton>The higher return objective increased VTI
+rather than Lilly.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/11-4
+00:02:11.269 --> 00:02:14.794
+<v Matthew C Helton>The reason is that the portfolio
+optimizer only operates</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/12-0
+00:02:14.874 --> 00:02:18.607
+<v Matthew C Helton>after the corporate controls have been
+applied.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/12-1
+00:02:18.607 --> 00:02:24.129
+<v Matthew C Helton>The reused project one DCF produced a
+base value of $637.42 per share.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/12-2
+00:02:24.129 --> 00:02:27.707
+<v Matthew C Helton>The information cutoff is December 9th,
+2026,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/12-3
+00:02:27.707 --> 00:02:33.929
+<v Matthew C Helton>and the latest completed Lilly close
+before that cutoff was December 8th at $1,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/12-4
+00:02:33.929 --> 00:02:34.474
+<v Matthew C Helton>424.10.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/13-0
+00:02:34.954 --> 00:02:38.324
+<v Matthew C Helton>That negative valuation cap produced a 0%
+valuation cap.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/13-1
+00:02:38.324 --> 00:02:41.222
+<v Matthew C Helton>So the optimizer was not permitted to use
+Lilly,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/13-2
+00:02:41.222 --> 00:02:44.474
+<v Matthew C Helton>even though my return objective became
+more demanding.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/14-0
+00:02:50.634 --> 00:02:55.549
+<v Matthew C Helton>That result changed my recommendation.
+It showed me that the recent stock</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/14-1
+00:02:55.549 --> 00:03:00.531
+<v Matthew C Helton>appreciation and the optimistic product
+thesis are not enough to justify a</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/14-2
+00:03:00.531 --> 00:03:04.317
+<v Matthew C Helton>portfolio allocation.
+The personal thesis has to survive</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/14-3
+00:03:04.317 --> 00:03:09.034
+<v Matthew C Helton>valuation, diversification, reserve,
+and the issuer exposure controls.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/15-0
+00:03:09.594 --> 00:03:13.185
+<v Matthew C Helton>This is the main lesson I carried forward
+from the corporate finance and investment</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/15-1
+00:03:13.185 --> 00:03:14.554
+<v Matthew C Helton>management parts of this course.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/16-0
+00:03:16.754 --> 00:03:21.699
+<v Matthew C Helton>I also challenged the AI component rather
+than accepting it automatically.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/16-1
+00:03:21.699 --> 00:03:26.645
+<v Matthew C Helton>I used the bounded filing AI agent to
+organize dated public evidence about</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/16-2
+00:03:26.645 --> 00:03:31.986
+<v Matthew C Helton>Lilly risks, not to make the allocation.
+It identified pricing and reimbursement</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/16-3
+00:03:31.986 --> 00:03:35.877
+<v Matthew C Helton>pressure, obesity competition,
+and valuation expectations,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/16-4
+00:03:35.877 --> 00:03:37.394
+<v Matthew C Helton>and it suggested a 2.5%</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/17-0
+00:03:37.674 --> 00:03:41.852
+<v Matthew C Helton>research ceiling.
+I accepted that only as an upper research</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/17-1
+00:03:41.852 --> 00:03:47.145
+<v Matthew C Helton>bound, not as a final allocation.
+The application checks that the review is</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/17-2
+00:03:47.145 --> 00:03:52.229
+<v Matthew C Helton>dated on or before the decision boundary,
+includes public SEC citations,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/17-3
+00:03:52.229 --> 00:03:57.034
+<v Matthew C Helton>uses the permitted 0, 2.5, or 5% grid,
+and has a documented analyst.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/18-0
+00:03:57.194 --> 00:04:00.335
+<v Matthew C Helton>disposition.
+The AI review and the valuation model</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/18-1
+00:04:00.335 --> 00:04:03.415
+<v Matthew C Helton>disagree.
+The research review permits up to 2.5%,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/18-2
+00:04:03.415 --> 00:04:07.604
+<v Matthew C Helton>but the valuation gate permits 0%.
+The lower valid control governs.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/18-3
+00:04:07.604 --> 00:04:12.223
+<v Matthew C Helton>I consider that disagreement a strength
+of the system because it makes the</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/18-4
+00:04:12.223 --> 00:04:16.474
+<v Matthew C Helton>conflict visible instead of blending it
+into a score that might look</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/19-0
+00:04:16.554 --> 00:04:18.954
+<v Matthew C Helton>more certain than the evidence supports.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/20-0
+00:04:22.154 --> 00:04:26.704
+<v Matthew C Helton>The app now also includes A bounded Lilly
+Research AI agent and a 10,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/20-1
+00:04:26.704 --> 00:04:31.449
+<v Matthew C Helton>000 scenario valuation distribution.
+The AI agent can discuss competitor</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/20-2
+00:04:31.449 --> 00:04:34.374
+<v Matthew C Helton>research leads,
+comparable valuation limits,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/20-3
+00:04:34.374 --> 00:04:37.884
+<v Matthew C Helton>risk management,
+and why Lilly is currently deferred.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/20-4
+00:04:37.884 --> 00:04:41.394
+<v Matthew C Helton>It is source bounded.
+It does not invent peer prices.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/21-0
+00:04:41.594 --> 00:04:42.954
+<v Matthew C Helton>or override the model.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/22-0
+00:04:43.794 --> 00:04:44.954
+<v Matthew C Helton>Give you an example.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/25-0
+00:05:00.074 --> 00:05:04.394
+<v Matthew C Helton>The simulation shows the range of DCF
+outcomes found right here.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/26-0
+00:05:05.674 --> 00:05:10.334
+<v Matthew C Helton>Under-disclosed assumption ranges.
+I use a histogram instead of forcing a</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/26-1
+00:05:10.334 --> 00:05:15.120
+<v Matthew C Helton>normal bell curve because DCF terminal
+value math can make outcomes skewed.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/26-2
+00:05:15.120 --> 00:05:19.780
+<v Matthew C Helton>It reports the share of modeled scenarios
+above or below the saved price,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/26-3
+00:05:19.780 --> 00:05:24.314
+<v Matthew C Helton>but I do not present those shares as
+future stock return probabilities.</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/27-0
+00:05:26.954 --> 00:05:30.863
+<v Matthew C Helton>My final research conclusion is that Lily
+remains worth researching as a</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/27-1
+00:05:30.863 --> 00:05:34.987
+<v Matthew C Helton>company-specific growth candidate,
+but the current evidence does not support</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/27-2
+00:05:34.987 --> 00:05:38.254
+<v Matthew C Helton>adding it directly to this reserve
+portfolio. The lock test,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/27-3
+00:05:38.254 --> 00:05:41.628
+<v Matthew C Helton>the AI output check,
+and the valuation to portfolio bridge all</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/27-4
+00:05:41.628 --> 00:05:44.467
+<v Matthew C Helton>point to the same current action.
+Defer direct Lily,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/27-5
+00:05:44.467 --> 00:05:46.074
+<v Matthew C Helton>keep the ETF-only paper pilot,</v>
+
+1d4f4425-1651-4798-a54f-59a6fd230fa3/28-0
+00:05:46.394 --> 00:05:49.914
+<v Matthew C Helton>And require refresh evidence before any
+live capital use.</v>

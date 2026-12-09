@@ -1,0 +1,10 @@
+{
+  "ticker": "LLY",
+  "as_of": "2026-12-08",
+  "decision_information_cutoff": "2026-12-09",
+  "adjusted_close": 1424.10,
+  "currency": "USD",
+  "source": "Yahoo Finance historical prices",
+  "source_url": "https://finance.yahoo.com/quote/LLY/history/",
+  "note": "Regular-session adjusted close on the latest completed trading day before the 2026-12-09 information cutoff. No intraday December 9 price is used."
+}
