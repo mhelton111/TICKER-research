@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-09",
+  "purpose": "Bounded LLY competitive and comparable-valuation research context refreshed through 2026-12-09. This is not a complete peer database or live market-data feed.",
+  "competitor_research_leads": [
+    {
+      "company": "Novo Nordisk",
+      "ticker": "NVO",
+      "reason": "Obesity/incretin competitive research lead. Novo's Q3 2026 report describes Wegovy pill launches, obesity-volume growth, and an obesity pipeline including CagriSema and oral zenagamtide; this is competitive context, not a relative-value conclusion.",
+      "source": "https://attachment.news.eu.nasdaq.com/abe4f9fe06f62a70f6cbcdc89007c2238"
+    },
+    {
+      "company": "Amgen",
+      "ticker": "AMGN",
+      "reason": "Obesity-pipeline competitive research lead. Its latest saved public filing is the Q3 2026 Form 10-Q; refreshed product and financial evidence is still needed before a formal peer valuation.",
+      "source": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm"
+    }
+  ],
+  "formal_comparable_valuation_status": "Not available in the saved point-in-time data. Share prices are not comparable across issuers. A future peer analysis requires synchronized prices, share counts, net debt, revenue, EBIT, EPS, and free cash flow from the same date boundary.",
+  "decision_corpus": [
+    {
+      "name": "LLY 10-Q",
+      "filing_date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"
+    },
+    {
+      "name": "LLY 8-K",
+      "filing_date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm"
+    },
+    {
+      "name": "LLY 8-K",
+      "filing_date": "2026-12-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm"
+    },
+    {
+      "name": "Lilly Innovation Day release",
+      "filing_date": "2026-12-07",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline"
+    }
+  ]
+}
